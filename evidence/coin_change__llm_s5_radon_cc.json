@@ -1,0 +1,1 @@
+{"/home/syco/Desktop/TharunProject/Project_Files/dataset/tasks/coin_change/solutions/llm/sample_5.py": [{"type": "function", "rank": "A", "endline": 25, "lineno": 4, "col_offset": 0, "complexity": 2, "name": "coin_change", "closures": [{"type": "function", "rank": "B", "endline": 23, "lineno": 13, "col_offset": 4, "complexity": 7, "name": "solve", "closures": []}]}]}

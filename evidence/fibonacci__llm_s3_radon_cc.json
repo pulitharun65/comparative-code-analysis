@@ -1,0 +1,1 @@
+{"/home/syco/Desktop/TharunProject/Project_Files/dataset/tasks/fibonacci/solutions/llm/sample_3.py": [{"type": "function", "rank": "A", "lineno": 15, "col_offset": 0, "endline": 27, "complexity": 3, "name": "_fib_pair", "closures": []}, {"type": "function", "rank": "A", "lineno": 30, "col_offset": 0, "endline": 38, "complexity": 2, "name": "fibonacci", "closures": []}]}

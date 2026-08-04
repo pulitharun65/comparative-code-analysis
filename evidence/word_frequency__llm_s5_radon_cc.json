@@ -1,0 +1,1 @@
+{"/home/syco/Desktop/TharunProject/Project_Files/dataset/tasks/word_frequency/solutions/llm/sample_5.py": [{"type": "function", "rank": "A", "col_offset": 0, "lineno": 4, "endline": 6, "name": "_clean_word", "complexity": 3, "closures": []}, {"type": "function", "rank": "A", "col_offset": 0, "lineno": 9, "endline": 23, "name": "word_frequency", "complexity": 3, "closures": []}]}

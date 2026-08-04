@@ -1,0 +1,1 @@
+{"/home/syco/Desktop/TharunProject/Project_Files/dataset/tasks/fizzbuzz/solutions/llm/sample_2.py": [{"type": "function", "rank": "A", "name": "_term", "col_offset": 0, "lineno": 4, "endline": 7, "complexity": 4, "closures": []}, {"type": "function", "rank": "A", "name": "fizzbuzz", "col_offset": 0, "lineno": 10, "endline": 16, "complexity": 2, "closures": []}]}

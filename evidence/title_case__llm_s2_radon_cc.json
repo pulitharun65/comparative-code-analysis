@@ -1,0 +1,1 @@
+{"/home/syco/Desktop/TharunProject/Project_Files/dataset/tasks/title_case/solutions/llm/sample_2.py": [{"type": "function", "rank": "A", "col_offset": 0, "endline": 8, "complexity": 2, "name": "_format_word", "lineno": 4, "closures": []}, {"type": "function", "rank": "A", "col_offset": 0, "endline": 19, "complexity": 2, "name": "title_case", "lineno": 11, "closures": []}]}

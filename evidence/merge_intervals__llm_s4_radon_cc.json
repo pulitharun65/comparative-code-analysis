@@ -1,0 +1,1 @@
+{"/home/syco/Desktop/TharunProject/Project_Files/dataset/tasks/merge_intervals/solutions/llm/sample_4.py": [{"type": "function", "rank": "A", "col_offset": 0, "lineno": 5, "endline": 12, "name": "_absorb", "complexity": 3, "closures": []}, {"type": "function", "rank": "A", "col_offset": 0, "lineno": 15, "endline": 22, "name": "merge_intervals", "complexity": 1, "closures": []}]}

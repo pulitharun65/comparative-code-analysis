@@ -1,0 +1,1 @@
+{"/home/syco/Desktop/TharunProject/Project_Files/dataset/tasks/max_subarray/solutions/llm/sample_5.py": [{"type": "function", "rank": "A", "lineno": 5, "name": "max_subarray", "col_offset": 0, "endline": 23, "complexity": 2, "closures": [{"type": "function", "rank": "A", "lineno": 17, "name": "step", "col_offset": 4, "endline": 20, "complexity": 1, "closures": []}]}]}

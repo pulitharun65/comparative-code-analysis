@@ -1,0 +1,1 @@
+{"/home/syco/Desktop/TharunProject/Project_Files/dataset/tasks/sum_of_digits/solutions/llm/sample_5.py": [{"type": "function", "rank": "A", "lineno": 1, "name": "_digits", "col_offset": 0, "endline": 8, "complexity": 3, "closures": []}, {"type": "function", "rank": "A", "lineno": 11, "name": "sum_of_digits", "col_offset": 0, "endline": 17, "complexity": 1, "closures": []}]}

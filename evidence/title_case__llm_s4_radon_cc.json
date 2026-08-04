@@ -1,0 +1,1 @@
+{"/home/syco/Desktop/TharunProject/Project_Files/dataset/tasks/title_case/solutions/llm/sample_4.py": [{"type": "function", "rank": "A", "endline": 16, "lineno": 4, "name": "title_case", "complexity": 1, "col_offset": 0, "closures": [{"type": "function", "rank": "A", "endline": 14, "lineno": 12, "name": "_capitalise", "complexity": 1, "col_offset": 4, "closures": []}]}]}
